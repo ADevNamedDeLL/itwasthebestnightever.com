@@ -4,7 +4,7 @@
 
 Archived reconstruction of **It Was The Best Night Ever**, based on the January 2022 Wayback Machine extraction.
 
-**Click <a href="https://example.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/itwasthebestnightever.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 ## Project files
 
