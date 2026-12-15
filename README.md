@@ -12,7 +12,7 @@ Archived reconstruction of **It Was The Best Night Ever**, based on the January 
 - `assets/video/best-night-ever.mp4` — recovered video used by the page.
 - `preservation/original-extraction/` — retained original extracted files.
 
-## Run locally
+## Or Run locally
 
 Open a terminal in the project directory and run:
 
